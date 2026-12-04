@@ -1,6 +1,6 @@
 {
   "source": "https://www.sisal.it/estrazioni/vincicasa",
-  "updatedAt": "2026-12-04T03:53:42.535150+00:00",
+  "updatedAt": "2026-12-04T14:18:23.447855+00:00",
   "draws": [
     {
       "date": "2026-12-03",
@@ -7961,7 +7961,7 @@
     ],
     "method": "ensemble-frequency-recent-pairs-structure-v1"
   },
-  "lastAttemptAt": "2026-12-04T03:52:17.372966+00:00",
+  "lastAttemptAt": "2026-12-04T14:17:02.129548+00:00",
   "historyComplete": false,
   "lastError": "Una o più fonti non hanno risposto correttamente; dati parzialmente aggiornati."
 }
