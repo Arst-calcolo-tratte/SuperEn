@@ -1,7 +1,18 @@
 {
   "source": "https://www.sisal.it/estrazioni/vincicasa",
-  "updatedAt": "2026-12-15T15:15:36.164360+00:00",
+  "updatedAt": "2026-12-16T08:22:35.116764+00:00",
   "draws": [
+    {
+      "date": "2026-12-15",
+      "contest": 349,
+      "numbers": [
+        1,
+        19,
+        20,
+        24,
+        38
+      ]
+    },
     {
       "date": "2026-12-14",
       "contest": 348,
@@ -7970,54 +7981,34 @@
   "model": {
     "status": "active",
     "numbers": [
-      4,
       19,
       25,
       26,
+      28,
       36
     ],
-    "score": 7.883237,
-    "historyUsed": 724,
+    "score": 7.926697,
+    "historyUsed": 725,
     "top10": [
       {
         "numbers": [
-          4,
-          19,
-          25,
-          26,
-          36
-        ],
-        "score": 7.883237
-      },
-      {
-        "numbers": [
-          4,
-          25,
-          26,
-          28,
-          36
-        ],
-        "score": 7.858297
-      },
-      {
-        "numbers": [
           19,
           25,
           26,
           28,
           36
         ],
-        "score": 7.857315
+        "score": 7.926697
       },
       {
         "numbers": [
-          8,
+          4,
+          19,
           25,
           26,
-          28,
           36
         ],
-        "score": 7.757516
+        "score": 7.895205
       },
       {
         "numbers": [
@@ -8027,37 +8018,27 @@
           36,
           38
         ],
-        "score": 7.751394
+        "score": 7.819837
       },
       {
         "numbers": [
           4,
-          8,
           25,
           26,
-          36
-        ],
-        "score": 7.531721
-      },
-      {
-        "numbers": [
-          4,
-          19,
-          25,
           28,
           36
         ],
-        "score": 7.403451
+        "score": 7.751306
       },
       {
         "numbers": [
           8,
-          19,
           25,
           26,
+          28,
           36
         ],
-        "score": 7.380329
+        "score": 7.707101
       },
       {
         "numbers": [
@@ -8067,7 +8048,37 @@
           36,
           38
         ],
-        "score": 7.361269
+        "score": 7.583397
+      },
+      {
+        "numbers": [
+          8,
+          19,
+          25,
+          26,
+          36
+        ],
+        "score": 7.45009
+      },
+      {
+        "numbers": [
+          4,
+          8,
+          25,
+          26,
+          36
+        ],
+        "score": 7.424602
+      },
+      {
+        "numbers": [
+          4,
+          19,
+          25,
+          28,
+          36
+        ],
+        "score": 7.416214
       },
       {
         "numbers": [
@@ -8075,14 +8086,14 @@
           25,
           26,
           36,
-          40
+          38
         ],
-        "score": 7.351244
+        "score": 7.360883
       }
     ],
     "method": "ensemble-frequency-recent-pairs-structure-v1"
   },
-  "lastAttemptAt": "2026-12-15T15:14:15.049981+00:00",
+  "lastAttemptAt": "2026-12-16T08:21:14.770970+00:00",
   "historyComplete": false,
   "lastError": "Una o più fonti non hanno risposto correttamente; dati parzialmente aggiornati."
 }
