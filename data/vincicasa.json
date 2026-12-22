@@ -1,7 +1,18 @@
 {
   "source": "https://www.sisal.it/estrazioni/vincicasa",
-  "updatedAt": "2026-12-22T13:27:22.040402+00:00",
+  "updatedAt": "2026-12-22T20:41:03.427184+00:00",
   "draws": [
+    {
+      "date": "2026-12-22",
+      "contest": 356,
+      "numbers": [
+        4,
+        10,
+        18,
+        19,
+        36
+      ]
+    },
     {
       "date": "2026-12-21",
       "contest": 355,
@@ -8047,25 +8058,15 @@
   "model": {
     "status": "active",
     "numbers": [
+      19,
       25,
       26,
       28,
-      36,
-      38
+      36
     ],
-    "score": 8.029412,
-    "historyUsed": 731,
+    "score": 8.184758,
+    "historyUsed": 732,
     "top10": [
-      {
-        "numbers": [
-          25,
-          26,
-          28,
-          36,
-          38
-        ],
-        "score": 8.029412
-      },
       {
         "numbers": [
           19,
@@ -8074,7 +8075,37 @@
           28,
           36
         ],
-        "score": 7.963047
+        "score": 8.184758
+      },
+      {
+        "numbers": [
+          25,
+          26,
+          28,
+          36,
+          38
+        ],
+        "score": 8.098397
+      },
+      {
+        "numbers": [
+          4,
+          19,
+          25,
+          26,
+          36
+        ],
+        "score": 8.034132
+      },
+      {
+        "numbers": [
+          4,
+          25,
+          26,
+          28,
+          36
+        ],
+        "score": 8.009583
       },
       {
         "numbers": [
@@ -8084,47 +8115,7 @@
           28,
           36
         ],
-        "score": 7.855791
-      },
-      {
-        "numbers": [
-          4,
-          25,
-          26,
-          28,
-          36
-        ],
-        "score": 7.787744
-      },
-      {
-        "numbers": [
-          4,
-          19,
-          25,
-          26,
-          36
-        ],
-        "score": 7.627288
-      },
-      {
-        "numbers": [
-          15,
-          25,
-          26,
-          28,
-          36
-        ],
-        "score": 7.589482
-      },
-      {
-        "numbers": [
-          16,
-          25,
-          26,
-          28,
-          36
-        ],
-        "score": 7.579337
+        "score": 7.925073
       },
       {
         "numbers": [
@@ -8134,7 +8125,37 @@
           36,
           38
         ],
-        "score": 7.492015
+        "score": 7.71398
+      },
+      {
+        "numbers": [
+          15,
+          25,
+          26,
+          28,
+          36
+        ],
+        "score": 7.659228
+      },
+      {
+        "numbers": [
+          4,
+          19,
+          25,
+          28,
+          36
+        ],
+        "score": 7.652816
+      },
+      {
+        "numbers": [
+          16,
+          25,
+          26,
+          28,
+          36
+        ],
+        "score": 7.649716
       },
       {
         "numbers": [
@@ -8144,22 +8165,12 @@
           28,
           36
         ],
-        "score": 7.362178
-      },
-      {
-        "numbers": [
-          25,
-          26,
-          28,
-          36,
-          40
-        ],
-        "score": 7.318471
+        "score": 7.584015
       }
     ],
     "method": "ensemble-frequency-recent-pairs-structure-v1"
   },
-  "lastAttemptAt": "2026-12-22T13:25:58.666147+00:00",
+  "lastAttemptAt": "2026-12-22T20:39:40.480795+00:00",
   "historyComplete": false,
   "lastError": "Una o più fonti non hanno risposto correttamente; dati parzialmente aggiornati."
 }
