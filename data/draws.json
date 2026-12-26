@@ -60461,6 +60461,6 @@
       "superstar": 0
     }
   ],
-  "lastAttemptAt": "2026-12-26T17:16:26.386329+00:00",
-  "lastError": null
+  "lastAttemptAt": "2026-12-26T21:21:04.834518+00:00",
+  "lastError": "HTTPError: HTTP Error 403: Forbidden"
 }
