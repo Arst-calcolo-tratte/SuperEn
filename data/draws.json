@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:56:48.272226+00:00",
+  "updatedAt": "2026-12-29T14:29:29.357377+00:00",
   "source": "https://www.superenalotto.it/archivio-estrazioni",
   "draws": [
     {
@@ -60474,6 +60474,6 @@
       "superstar": 0
     }
   ],
-  "lastAttemptAt": "2026-12-29T05:49:32.742941+00:00",
-  "lastError": "HTTPError: HTTP Error 403: Forbidden"
+  "lastAttemptAt": "2026-12-29T14:29:28.473020+00:00",
+  "lastError": null
 }
