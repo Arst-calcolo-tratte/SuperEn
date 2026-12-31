@@ -1,7 +1,18 @@
 {
   "source": "https://www.sisal.it/estrazioni/vincicasa",
-  "updatedAt": "2026-12-31T13:52:55.219333+00:00",
+  "updatedAt": "2026-12-31T21:12:15.717389+00:00",
   "draws": [
+    {
+      "date": "2026-12-31",
+      "contest": 365,
+      "numbers": [
+        7,
+        21,
+        27,
+        29,
+        30
+      ]
+    },
     {
       "date": "2026-12-30",
       "contest": 364,
@@ -8152,8 +8163,8 @@
       28,
       36
     ],
-    "score": 8.161902,
-    "historyUsed": 740,
+    "score": 8.056703,
+    "historyUsed": 741,
     "top10": [
       {
         "numbers": [
@@ -8163,7 +8174,7 @@
           28,
           36
         ],
-        "score": 8.161902
+        "score": 8.056703
       },
       {
         "numbers": [
@@ -8173,17 +8184,7 @@
           26,
           36
         ],
-        "score": 8.011275
-      },
-      {
-        "numbers": [
-          25,
-          26,
-          28,
-          36,
-          38
-        ],
-        "score": 7.980529
+        "score": 7.906076
       },
       {
         "numbers": [
@@ -8193,7 +8194,17 @@
           28,
           36
         ],
-        "score": 7.948813
+        "score": 7.901144
+      },
+      {
+        "numbers": [
+          25,
+          26,
+          28,
+          36,
+          38
+        ],
+        "score": 7.874885
       },
       {
         "numbers": [
@@ -8203,7 +8214,7 @@
           28,
           36
         ],
-        "score": 7.900966
+        "score": 7.852792
       },
       {
         "numbers": [
@@ -8213,17 +8224,7 @@
           28,
           36
         ],
-        "score": 7.686093
-      },
-      {
-        "numbers": [
-          19,
-          25,
-          26,
-          36,
-          38
-        ],
-        "score": 7.633671
+        "score": 7.638815
       },
       {
         "numbers": [
@@ -8233,7 +8234,7 @@
           28,
           36
         ],
-        "score": 7.600566
+        "score": 7.552903
       },
       {
         "numbers": [
@@ -8243,7 +8244,17 @@
           30,
           36
         ],
-        "score": 7.539453
+        "score": 7.495455
+      },
+      {
+        "numbers": [
+          19,
+          25,
+          26,
+          36,
+          38
+        ],
+        "score": 7.471282
       },
       {
         "numbers": [
@@ -8253,12 +8264,12 @@
           26,
           36
         ],
-        "score": 7.533536
+        "score": 7.428618
       }
     ],
     "method": "ensemble-frequency-recent-pairs-structure-v1"
   },
-  "lastAttemptAt": "2026-12-31T13:51:29.639336+00:00",
+  "lastAttemptAt": "2026-12-31T21:10:51.927996+00:00",
   "historyComplete": false,
   "lastError": "Una o più fonti non hanno risposto correttamente; dati parzialmente aggiornati."
 }
